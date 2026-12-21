@@ -66,9 +66,11 @@ Contributions, suggestions, and improvements are welcome.
 
 ## Author
 
-**Abdessamad**
+**Abdessamad Fardeheb**
 
 Industrial Automation | PLC Programming | HMI & SCADA
+
+GitHub: [@Samidou-Automation](https://github.com/Samidou-Automation)
 
 ## License
 
