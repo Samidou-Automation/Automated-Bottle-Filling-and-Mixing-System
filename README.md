@@ -39,22 +39,6 @@ The automated production process consists of the following stages:
 6. Fill bottles according to the selected bottle configuration.
 7. Count the filled bottles and stop when the target quantity is reached.
 
-## HMI Screenshots
-
-The following section presents the Human-Machine Interface developed using WinCC.
-
-### Main Supervision Screen
-
-![Main HMI Screen](Images/Main_HMI.png)
-
-### Recipe Management
-
-![Recipe Management](Images/Recipe_Screen.png)
-
-### PLC Program
-
-![PLC Program](Images/PLC_Tags.png)
-
 ## Project Download
 
 The complete TIA Portal project is available in the following directory:
