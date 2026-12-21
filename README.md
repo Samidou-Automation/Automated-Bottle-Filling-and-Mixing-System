@@ -41,9 +41,9 @@ The automated production process consists of the following stages:
 
 ## Project Download
 
-The complete TIA Portal project is available in the following directory:
+The complete TIA Portal project is available in the following archive:
 
-`TIA_Portal_Project/`
+Bottle_Filling_Mixing_System.rar
 
 Download the compressed project archive and extract it using WinRAR.
 
