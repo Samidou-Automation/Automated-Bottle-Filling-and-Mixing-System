@@ -8,6 +8,12 @@ This project focuses on the automation of a small-scale beverage production proc
 
 The system combines PLC programming and HMI supervision to control the different stages of production, manage beverage recipes, and configure bottle filling parameters.
 
+## HMI Operating Screen
+
+The following image shows the main HMI interface developed using WinCC for monitoring and controlling the automated production process.
+
+![Automated Bottle Filling and Mixing System - HMI](Operating_Screen.webp)
+
 ## System Features
 
 - **Automatic Dosing:** Controlled dosing of water, sugar, and juice concentrate.
