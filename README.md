@@ -12,7 +12,7 @@ The system combines PLC programming and HMI supervision to control the different
 
 The following image shows the main HMI interface developed using WinCC for monitoring and controlling the automated production process.
 
-![Automated Bottle Filling and Mixing System - HMI](Operating_Screen.webp)
+![Operating Screen](HMI_Images/Operating_Screen.png)
 
 ## System Features
 
